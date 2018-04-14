@@ -1,3 +1,5 @@
++ [test](#test)
+
 # Destructive Dot
 Destructive Dot is a game developped in the lua language using Löve as a game engine by Quôzul. The goal of the game is to destroy the maximum of blocks without getting out of range from them.
 
@@ -16,3 +18,5 @@ First, download the lastest version from [here](https://github.com/Quozul/destru
 ***
 ### About Quôzul ([see here](https://github.com/Quozul) for more updates of my bio)
 I am a 16 years old high school student in the computer industry in France and I train myself to develop small games in my spare time or school holidays. Excuse me if my English is not perfect 😅.
+
+# Test
