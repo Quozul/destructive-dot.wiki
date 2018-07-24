@@ -11,8 +11,3 @@ There is 5 types of blocks, each one with a different color:
 
 # How can I install the game?
 First, download the lastest version from [here](https://github.com/Quozul/destructive-dot/releases/latest) and check [this](https://github.com/Quozul/destructive-dot/wiki/Installation-instructions) page of the wiki for instructions about installation on your device.
-
-
-***
-### About Quôzul ([see here](https://github.com/Quozul) for more updates of my bio)
-I am a 16 years old high school student in the computer industry in France and I train myself to develop small games in my spare time or school holidays. Excuse me if my English is not perfect 😅.
